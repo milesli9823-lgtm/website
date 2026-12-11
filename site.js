@@ -35,7 +35,7 @@ function render(){
   $('#lang').textContent=t('中文','English');
   $('#lang').lang=t('zh-CN','en');
   $('#close').setAttribute('aria-label',t('Close','关闭'));
-  $('.portrait img').alt=t('Minjin Li with his accordion','黎泯瑾与手风琴');
+  $('.portrait img').alt=t('Minjin Li seated in a black suit','黎泯瑾身着黑色西装的坐姿肖像');
   $('figure img').alt=t('Graduation recital poster, 25 June 2025','2025 年 6 月 25 日硕士毕业音乐会海报');
   for(const [el,en] of translatable) el.innerHTML=t(en,el.dataset.zh);
   moreLabel();
